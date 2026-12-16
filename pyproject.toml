@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "product-fidelity"
+version = "1.0.0"
+description = "Offline product fidelity checker: rendered frame vs product photo"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.11", "Pillow>=10.0"]
+
+[project.scripts]
+productfidelity = "productfidelity.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["productfidelity*"]

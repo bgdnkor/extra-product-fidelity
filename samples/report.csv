@@ -1,0 +1,17 @@
+id,score,verdict,color,pattern,shape,diff_summary
+earbuds_pass,86.78,pass,67.04,99.52,93.47,dominant colour shifted (Lab a/b delta 7.6)
+earbuds_wrong_color,67.47,flag,11.77,96.63,95.52,dominant colour shifted (Lab a/b delta 93.1)
+earbuds_wrong_pattern,59.05,flag,87.51,7.52,94.43,pattern/texture differs from reference
+earbuds_extra_part,10.76,flag,99.54,99.12,76.63,silhouette protrusion: added or missing part (radial deviation 0.40)
+mug_pass,89.67,pass,75.43,96.75,97.35,dominant colour shifted (Lab a/b delta 5.1)
+mug_wrong_color,67.43,flag,21.7,86.52,97.06,dominant colour shifted (Lab a/b delta 46.2)
+mug_wrong_pattern,62.73,flag,47.15,51.47,96.93,dominant colour shifted (Lab a/b delta 39.9); pattern/texture differs from reference
+mug_extra_part,39.86,flag,95.79,77.81,76.42,pattern/texture differs from reference; silhouette protrusion: added or missing part (radial deviation 0.25)
+bottle_pass,92.55,pass,90.66,92.74,94.61,no significant divergence detected
+bottle_wrong_color,44.01,flag,10.83,87.26,92.8,dominant colour shifted (Lab a/b delta 97.0)
+bottle_wrong_pattern,69.36,flag,62.63,57.53,93.59,dominant colour shifted (Lab a/b delta 20.6); pattern/texture differs from reference
+bottle_extra_part,1.97,flag,98.13,74.29,57.19,pattern/texture differs from reference; silhouette protrusion: added or missing part (radial deviation 0.55)
+tote_pass,75.38,pass,74.64,66.74,88.01,dominant colour shifted (Lab a/b delta 7.5); pattern/texture differs from reference
+tote_wrong_color,58.24,flag,16.52,71.84,90.44,dominant colour shifted (Lab a/b delta 52.1); pattern/texture differs from reference
+tote_wrong_pattern,66.54,flag,89.59,24.27,95.92,pattern/texture differs from reference
+tote_extra_part,40.54,flag,93.9,62.03,61.7,pattern/texture differs from reference; silhouette protrusion: added or missing part (radial deviation 0.24)

@@ -1,0 +1,100 @@
+{
+  "pairs": [
+    {
+      "id": "earbuds_pass",
+      "reference": "earbuds_ref.png",
+      "render": "earbuds_pass.png",
+      "expected": "pass"
+    },
+    {
+      "id": "earbuds_wrong_color",
+      "reference": "earbuds_ref.png",
+      "render": "earbuds_wrong_color.png",
+      "expected": "flag"
+    },
+    {
+      "id": "earbuds_wrong_pattern",
+      "reference": "earbuds_ref.png",
+      "render": "earbuds_wrong_pattern.png",
+      "expected": "flag"
+    },
+    {
+      "id": "earbuds_extra_part",
+      "reference": "earbuds_ref.png",
+      "render": "earbuds_extra_part.png",
+      "expected": "flag"
+    },
+    {
+      "id": "mug_pass",
+      "reference": "mug_ref.png",
+      "render": "mug_pass.png",
+      "expected": "pass"
+    },
+    {
+      "id": "mug_wrong_color",
+      "reference": "mug_ref.png",
+      "render": "mug_wrong_color.png",
+      "expected": "flag"
+    },
+    {
+      "id": "mug_wrong_pattern",
+      "reference": "mug_ref.png",
+      "render": "mug_wrong_pattern.png",
+      "expected": "flag"
+    },
+    {
+      "id": "mug_extra_part",
+      "reference": "mug_ref.png",
+      "render": "mug_extra_part.png",
+      "expected": "flag"
+    },
+    {
+      "id": "bottle_pass",
+      "reference": "bottle_ref.png",
+      "render": "bottle_pass.png",
+      "expected": "pass"
+    },
+    {
+      "id": "bottle_wrong_color",
+      "reference": "bottle_ref.png",
+      "render": "bottle_wrong_color.png",
+      "expected": "flag"
+    },
+    {
+      "id": "bottle_wrong_pattern",
+      "reference": "bottle_ref.png",
+      "render": "bottle_wrong_pattern.png",
+      "expected": "flag"
+    },
+    {
+      "id": "bottle_extra_part",
+      "reference": "bottle_ref.png",
+      "render": "bottle_extra_part.png",
+      "expected": "flag"
+    },
+    {
+      "id": "tote_pass",
+      "reference": "tote_ref.png",
+      "render": "tote_pass.png",
+      "expected": "pass"
+    },
+    {
+      "id": "tote_wrong_color",
+      "reference": "tote_ref.png",
+      "render": "tote_wrong_color.png",
+      "expected": "flag"
+    },
+    {
+      "id": "tote_wrong_pattern",
+      "reference": "tote_ref.png",
+      "render": "tote_wrong_pattern.png",
+      "expected": "flag"
+    },
+    {
+      "id": "tote_extra_part",
+      "reference": "tote_ref.png",
+      "render": "tote_extra_part.png",
+      "expected": "flag"
+    }
+  ]
+}

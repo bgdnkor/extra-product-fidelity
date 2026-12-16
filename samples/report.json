@@ -1,0 +1,690 @@
+{
+  "summary": {
+    "total_pairs": 16,
+    "passed": 4,
+    "flagged": 12,
+    "threshold": 70.0,
+    "weights": {
+      "color": 0.34,
+      "pattern": 0.38,
+      "shape": 0.28
+    },
+    "labeled": {
+      "count": 16,
+      "accuracy": 1.0,
+      "false_pass_rate": 0.0,
+      "false_flag_rate": 0.0,
+      "confusion": {
+        "tp": 12,
+        "fn": 0,
+        "tn": 4,
+        "fp": 0
+      }
+    }
+  },
+  "pairs": [
+    {
+      "id": "earbuds_pass",
+      "reference": "samples/earbuds_ref.png",
+      "render": "samples/earbuds_pass.png",
+      "score": 86.78,
+      "verdict": "pass",
+      "sub_scores": {
+        "color": 67.04,
+        "pattern": 99.52,
+        "shape": 93.47
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.527,
+          "mean_ab_shift": 7.6,
+          "lightness_ratio": 0.911
+        },
+        "pattern": {
+          "gradient_cosine": 1.0,
+          "lbp_cosine": 1.0,
+          "energy_similarity": 1.0,
+          "layout_correlation": 0.9032,
+          "texture_correlation": 1.0,
+          "aligned_angle": 8
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9481,
+          "radial_profile_similarity": 0.9448,
+          "radial_max_deviation": 0.0375,
+          "aspect_ratio_similarity": 0.8308,
+          "fill_similarity": 0.7675,
+          "hu_similarity": 0.984,
+          "fill_ratio": 0.912
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 7.6)"
+      ],
+      "expected": "pass",
+      "correct": true
+    },
+    {
+      "id": "earbuds_wrong_color",
+      "reference": "samples/earbuds_ref.png",
+      "render": "samples/earbuds_wrong_color.png",
+      "score": 67.47,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 11.77,
+        "pattern": 96.63,
+        "shape": 95.52
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.0039,
+          "mean_ab_shift": 93.06,
+          "lightness_ratio": 1.003
+        },
+        "pattern": {
+          "gradient_cosine": 1.0,
+          "lbp_cosine": 1.0,
+          "energy_similarity": 1.0,
+          "layout_correlation": 0.3265,
+          "texture_correlation": 1.0,
+          "aligned_angle": -2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9542,
+          "radial_profile_similarity": 0.9428,
+          "radial_max_deviation": 0.0694,
+          "aspect_ratio_similarity": 0.9029,
+          "fill_similarity": 0.8554,
+          "hu_similarity": 0.9852,
+          "fill_ratio": 0.947
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 93.1)"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "earbuds_wrong_pattern",
+      "reference": "samples/earbuds_ref.png",
+      "render": "samples/earbuds_wrong_pattern.png",
+      "score": 59.05,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 87.51,
+        "pattern": 7.52,
+        "shape": 94.43
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.7225,
+          "mean_ab_shift": 0.0,
+          "lightness_ratio": 1.0
+        },
+        "pattern": {
+          "gradient_cosine": 0.0,
+          "lbp_cosine": 0.1373,
+          "energy_similarity": 0.0052,
+          "layout_correlation": 0.8074,
+          "texture_correlation": 0.0,
+          "aligned_angle": 0
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9542,
+          "radial_profile_similarity": 0.9022,
+          "radial_max_deviation": 0.1148,
+          "aspect_ratio_similarity": 0.9029,
+          "fill_similarity": 0.8468,
+          "hu_similarity": 0.986,
+          "fill_ratio": 0.943
+        }
+      },
+      "diff_summary": [
+        "pattern/texture differs from reference"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "earbuds_extra_part",
+      "reference": "samples/earbuds_ref.png",
+      "render": "samples/earbuds_extra_part.png",
+      "score": 10.76,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 99.54,
+        "pattern": 99.12,
+        "shape": 76.63
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.9897,
+          "mean_ab_shift": 0.0,
+          "lightness_ratio": 1.0
+        },
+        "pattern": {
+          "gradient_cosine": 1.0,
+          "lbp_cosine": 1.0,
+          "energy_similarity": 1.0,
+          "layout_correlation": 0.8234,
+          "texture_correlation": 1.0,
+          "aligned_angle": -4
+        },
+        "shape": {
+          "best_silhouette_iou": 0.8746,
+          "radial_profile_similarity": 0.5405,
+          "radial_max_deviation": 0.3956,
+          "aspect_ratio_similarity": 0.6935,
+          "fill_similarity": 0.7919,
+          "hu_similarity": 0.9827,
+          "fill_ratio": 0.922
+        }
+      },
+      "diff_summary": [
+        "silhouette protrusion: added or missing part (radial deviation 0.40)"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "mug_pass",
+      "reference": "samples/mug_ref.png",
+      "render": "samples/mug_pass.png",
+      "score": 89.67,
+      "verdict": "pass",
+      "sub_scores": {
+        "color": 75.43,
+        "pattern": 96.75,
+        "shape": 97.35
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.6359,
+          "mean_ab_shift": 5.13,
+          "lightness_ratio": 0.942
+        },
+        "pattern": {
+          "gradient_cosine": 0.9999,
+          "lbp_cosine": 0.97,
+          "energy_similarity": 0.9347,
+          "layout_correlation": 0.9843,
+          "texture_correlation": 0.9293,
+          "aligned_angle": 2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9672,
+          "radial_profile_similarity": 0.9505,
+          "radial_max_deviation": 0.0407,
+          "aspect_ratio_similarity": 0.9715,
+          "fill_similarity": 0.9063,
+          "hu_similarity": 0.9952,
+          "fill_ratio": 0.966
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 5.1)"
+      ],
+      "expected": "pass",
+      "correct": true
+    },
+    {
+      "id": "mug_wrong_color",
+      "reference": "samples/mug_ref.png",
+      "render": "samples/mug_wrong_color.png",
+      "score": 67.43,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 21.7,
+        "pattern": 86.52,
+        "shape": 97.06
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.0958,
+          "mean_ab_shift": 46.16,
+          "lightness_ratio": 0.885
+        },
+        "pattern": {
+          "gradient_cosine": 0.9999,
+          "lbp_cosine": 0.9765,
+          "energy_similarity": 0.9962,
+          "layout_correlation": 0.3027,
+          "texture_correlation": 0.6253,
+          "aligned_angle": -2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9568,
+          "radial_profile_similarity": 0.9618,
+          "radial_max_deviation": 0.0366,
+          "aspect_ratio_similarity": 0.9577,
+          "fill_similarity": 0.871,
+          "hu_similarity": 0.9943,
+          "fill_ratio": 0.953
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 46.2)"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "mug_wrong_pattern",
+      "reference": "samples/mug_ref.png",
+      "render": "samples/mug_wrong_pattern.png",
+      "score": 62.73,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 47.15,
+        "pattern": 51.47,
+        "shape": 96.93
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.6401,
+          "mean_ab_shift": 39.85,
+          "lightness_ratio": 0.773
+        },
+        "pattern": {
+          "gradient_cosine": 0.5565,
+          "lbp_cosine": 0.6605,
+          "energy_similarity": 0.8958,
+          "layout_correlation": 0.67,
+          "texture_correlation": 0.1267,
+          "aligned_angle": 0
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9571,
+          "radial_profile_similarity": 0.9588,
+          "radial_max_deviation": 0.0372,
+          "aspect_ratio_similarity": 0.9577,
+          "fill_similarity": 0.8662,
+          "hu_similarity": 0.9928,
+          "fill_ratio": 0.951
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 39.9)",
+        "pattern/texture differs from reference"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "mug_extra_part",
+      "reference": "samples/mug_ref.png",
+      "render": "samples/mug_extra_part.png",
+      "score": 39.86,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 95.79,
+        "pattern": 77.81,
+        "shape": 76.42
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.9302,
+          "mean_ab_shift": 0.62,
+          "lightness_ratio": 0.993
+        },
+        "pattern": {
+          "gradient_cosine": 0.9998,
+          "lbp_cosine": 0.9882,
+          "energy_similarity": 0.7587,
+          "layout_correlation": 0.6848,
+          "texture_correlation": 0.2838,
+          "aligned_angle": -8
+        },
+        "shape": {
+          "best_silhouette_iou": 0.8495,
+          "radial_profile_similarity": 0.7065,
+          "radial_max_deviation": 0.254,
+          "aspect_ratio_similarity": 0.7799,
+          "fill_similarity": 0.7662,
+          "hu_similarity": 0.61,
+          "fill_ratio": 0.911
+        }
+      },
+      "diff_summary": [
+        "pattern/texture differs from reference",
+        "silhouette protrusion: added or missing part (radial deviation 0.25)"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "bottle_pass",
+      "reference": "samples/bottle_ref.png",
+      "render": "samples/bottle_pass.png",
+      "score": 92.55,
+      "verdict": "pass",
+      "sub_scores": {
+        "color": 90.66,
+        "pattern": 92.74,
+        "shape": 94.61
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.8618,
+          "mean_ab_shift": 1.87,
+          "lightness_ratio": 0.98
+        },
+        "pattern": {
+          "gradient_cosine": 0.9996,
+          "lbp_cosine": 0.8987,
+          "energy_similarity": 0.9508,
+          "layout_correlation": 0.8518,
+          "texture_correlation": 0.8608,
+          "aligned_angle": -2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.952,
+          "radial_profile_similarity": 0.9014,
+          "radial_max_deviation": 0.0987,
+          "aspect_ratio_similarity": 0.9128,
+          "fill_similarity": 0.8389,
+          "hu_similarity": 0.9991,
+          "fill_ratio": 0.94
+        }
+      },
+      "diff_summary": [
+        "no significant divergence detected"
+      ],
+      "expected": "pass",
+      "correct": true
+    },
+    {
+      "id": "bottle_wrong_color",
+      "reference": "samples/bottle_ref.png",
+      "render": "samples/bottle_wrong_color.png",
+      "score": 44.01,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 10.83,
+        "pattern": 87.26,
+        "shape": 92.8
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.0255,
+          "mean_ab_shift": 96.96,
+          "lightness_ratio": 0.843
+        },
+        "pattern": {
+          "gradient_cosine": 0.999,
+          "lbp_cosine": 0.8991,
+          "energy_similarity": 0.9409,
+          "layout_correlation": 0.2649,
+          "texture_correlation": 0.7634,
+          "aligned_angle": -2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9466,
+          "radial_profile_similarity": 0.8728,
+          "radial_max_deviation": 0.2156,
+          "aspect_ratio_similarity": 0.8861,
+          "fill_similarity": 0.7925,
+          "hu_similarity": 0.9986,
+          "fill_ratio": 0.922
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 97.0)"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "bottle_wrong_pattern",
+      "reference": "samples/bottle_ref.png",
+      "render": "samples/bottle_wrong_pattern.png",
+      "score": 69.36,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 62.63,
+        "pattern": 57.53,
+        "shape": 93.59
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.7515,
+          "mean_ab_shift": 20.65,
+          "lightness_ratio": 1.329
+        },
+        "pattern": {
+          "gradient_cosine": 0.783,
+          "lbp_cosine": 0.6351,
+          "energy_similarity": 0.9899,
+          "layout_correlation": 0.5349,
+          "texture_correlation": 0.067,
+          "aligned_angle": 2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9567,
+          "radial_profile_similarity": 0.8972,
+          "radial_max_deviation": 0.0751,
+          "aspect_ratio_similarity": 0.8861,
+          "fill_similarity": 0.7889,
+          "hu_similarity": 0.9978,
+          "fill_ratio": 0.92
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 20.6)",
+        "pattern/texture differs from reference"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "bottle_extra_part",
+      "reference": "samples/bottle_ref.png",
+      "render": "samples/bottle_extra_part.png",
+      "score": 1.97,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 98.13,
+        "pattern": 74.29,
+        "shape": 57.19
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.9584,
+          "mean_ab_shift": 0.0,
+          "lightness_ratio": 1.0
+        },
+        "pattern": {
+          "gradient_cosine": 0.9519,
+          "lbp_cosine": 0.9008,
+          "energy_similarity": 0.9179,
+          "layout_correlation": 0.3036,
+          "texture_correlation": 0.3102,
+          "aligned_angle": 0
+        },
+        "shape": {
+          "best_silhouette_iou": 0.7323,
+          "radial_profile_similarity": 0.4315,
+          "radial_max_deviation": 0.5472,
+          "aspect_ratio_similarity": 0.4339,
+          "fill_similarity": 0.4575,
+          "hu_similarity": 0.9829,
+          "fill_ratio": 0.761
+        }
+      },
+      "diff_summary": [
+        "pattern/texture differs from reference",
+        "silhouette protrusion: added or missing part (radial deviation 0.55)"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "tote_pass",
+      "reference": "samples/tote_ref.png",
+      "render": "samples/tote_pass.png",
+      "score": 75.38,
+      "verdict": "pass",
+      "sub_scores": {
+        "color": 74.64,
+        "pattern": 66.74,
+        "shape": 88.01
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.6822,
+          "mean_ab_shift": 7.46,
+          "lightness_ratio": 0.953
+        },
+        "pattern": {
+          "gradient_cosine": 0.9983,
+          "lbp_cosine": 0.6299,
+          "energy_similarity": 0.9195,
+          "layout_correlation": 0.4652,
+          "texture_correlation": 0.1813,
+          "aligned_angle": -8
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9404,
+          "radial_profile_similarity": 0.9597,
+          "radial_max_deviation": 0.0469,
+          "aspect_ratio_similarity": 0.8388,
+          "fill_similarity": 0.7606,
+          "hu_similarity": 0.4469,
+          "fill_ratio": 0.909
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 7.5)",
+        "pattern/texture differs from reference"
+      ],
+      "expected": "pass",
+      "correct": true
+    },
+    {
+      "id": "tote_wrong_color",
+      "reference": "samples/tote_ref.png",
+      "render": "samples/tote_wrong_color.png",
+      "score": 58.24,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 16.52,
+        "pattern": 71.84,
+        "shape": 90.44
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.0071,
+          "mean_ab_shift": 52.08,
+          "lightness_ratio": 1.078
+        },
+        "pattern": {
+          "gradient_cosine": 0.9982,
+          "lbp_cosine": 0.6189,
+          "energy_similarity": 0.9498,
+          "layout_correlation": 0.1327,
+          "texture_correlation": 0.4508,
+          "aligned_angle": -4
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9498,
+          "radial_profile_similarity": 0.953,
+          "radial_max_deviation": 0.0587,
+          "aspect_ratio_similarity": 0.8998,
+          "fill_similarity": 0.8642,
+          "hu_similarity": 0.4493,
+          "fill_ratio": 0.95
+        }
+      },
+      "diff_summary": [
+        "dominant colour shifted (Lab a/b delta 52.1)",
+        "pattern/texture differs from reference"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "tote_wrong_pattern",
+      "reference": "samples/tote_ref.png",
+      "render": "samples/tote_wrong_pattern.png",
+      "score": 66.54,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 89.59,
+        "pattern": 24.27,
+        "shape": 95.92
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.9746,
+          "mean_ab_shift": 5.65,
+          "lightness_ratio": 0.905
+        },
+        "pattern": {
+          "gradient_cosine": 0.1941,
+          "lbp_cosine": 0.1314,
+          "energy_similarity": 0.9511,
+          "layout_correlation": 0.4865,
+          "texture_correlation": 0.0897,
+          "aligned_angle": 6
+        },
+        "shape": {
+          "best_silhouette_iou": 0.9526,
+          "radial_profile_similarity": 0.9544,
+          "radial_max_deviation": 0.0349,
+          "aspect_ratio_similarity": 0.8998,
+          "fill_similarity": 0.8636,
+          "hu_similarity": 0.9931,
+          "fill_ratio": 0.95
+        }
+      },
+      "diff_summary": [
+        "pattern/texture differs from reference"
+      ],
+      "expected": "flag",
+      "correct": true
+    },
+    {
+      "id": "tote_extra_part",
+      "reference": "samples/tote_ref.png",
+      "render": "samples/tote_extra_part.png",
+      "score": 40.54,
+      "verdict": "flag",
+      "sub_scores": {
+        "color": 93.9,
+        "pattern": 62.03,
+        "shape": 61.7
+      },
+      "details": {
+        "color": {
+          "histogram_intersection": 0.9742,
+          "mean_ab_shift": 2.86,
+          "lightness_ratio": 0.95
+        },
+        "pattern": {
+          "gradient_cosine": 0.89,
+          "lbp_cosine": 0.575,
+          "energy_similarity": 0.7646,
+          "layout_correlation": 0.3558,
+          "texture_correlation": 0.283,
+          "aligned_angle": -2
+        },
+        "shape": {
+          "best_silhouette_iou": 0.7232,
+          "radial_profile_similarity": 0.678,
+          "radial_max_deviation": 0.2385,
+          "aspect_ratio_similarity": 0.7023,
+          "fill_similarity": 0.7212,
+          "hu_similarity": 0.2124,
+          "fill_ratio": 0.892
+        }
+      },
+      "diff_summary": [
+        "pattern/texture differs from reference",
+        "silhouette protrusion: added or missing part (radial deviation 0.24)"
+      ],
+      "expected": "flag",
+      "correct": true
+    }
+  ]
+}
